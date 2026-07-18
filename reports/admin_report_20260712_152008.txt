@@ -1,0 +1,64 @@
+==============================================
+ Linux Administration Automation Suite Report
+==============================================
+
+Generated On : Sunday 12 July 2026 03:20:08 PM IST
+Hostname     : kali
+
+--------------- System Summary ---------------
+Uptime:
+ 15:20:08 up  2:37,  1 user,  load average: 0.00, 0.04, 0.08
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           8.3Gi       1.3Gi       5.8Gi        27Mi       1.4Gi       7.0Gi
+Swap:          4.6Gi          0B       4.6Gi
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        84G   20G   61G  25% /
+
+Active Users:
+root     seat0        2026-07-12 12:24 (:0)
+
+Running Services:
+  UNIT                      LOAD   ACTIVE SUB     DESCRIPTION
+  accounts-daemon.service   loaded active running Accounts Service
+  colord.service            loaded active running Manage, Install and Generate Color Profiles
+  containerd.service        loaded active running containerd container runtime
+  cron.service              loaded active running Regular background program processing daemon
+  dbus.service              loaded active running D-Bus System Message Bus
+  docker.service            loaded active running Docker Application Container Engine
+  firewalld.service         loaded active running firewalld - dynamic firewall daemon
+  getty@tty1.service        loaded active running Getty on tty1
+  haveged.service           loaded active running Entropy Daemon based on the HAVEGE algorithm
+  hello.service             loaded active running Hello Service
+  lightdm.service           loaded active running Light Display Manager
+  ModemManager.service      loaded active running Modem Manager
+  NetworkManager.service    loaded active running Network Manager
+  open-vm-tools.service     loaded active running Service for virtual machines hosted on VMware
+  polkit.service            loaded active running Authorization Manager
+  rsyslog.service           loaded active running System Logging Service
+  rtkit-daemon.service      loaded active running RealtimeKit Scheduling Policy Service
+  systemd-journald.service  loaded active running Journal Service
+  systemd-logind.service    loaded active running User Login Management
+  systemd-timesyncd.service loaded active running Network Time Synchronization
+  systemd-udevd.service     loaded active running Rule-based Manager for Device Events and Files
+  systemd-userdbd.service   loaded active running User Database Manager
+  udisks2.service           loaded active running Disk Manager
+  upower.service            loaded active running Daemon for power management
+  user@0.service            loaded active running User Manager for UID 0
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+25 loaded units listed.
+
+--------------- Activity Log -----------------
+ 
+2026-07-12 15:14:50 | MODULE: Service | ACTION: Check Status | SERVICE: ssh
+2026-07-12 15:16:33 | MODULE: Health | ACTION: Complete Health Check
+2026-07-12 15:18:09 | MODULE: Health | ACTION: Complete Health Check
+
+==============================================
