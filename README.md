@@ -139,7 +139,7 @@ Example log format:
 
 The Linux Administration Automation Suite has been designed as a generic Bash shell application intended to be portable across most Linux distributions. The core functionality relies on standard Linux utilities and Bash scripting, making the application largely distribution-independent.
 
-For package management, the current implementation uses the **APT** package manager because the project was developed and demonstrated on **Kali Linux**, which is based on Debian. On Linux distributions that use different package managers (such as **DNF** on Fedora, **YUM** on older Red Hat/CentOS systems, or **Pacman** on Arch Linux), only the package management module needs to be modified or configured to use the appropriate package manager. All other modules remain compatible with standard Linux systems.
+For package management, the current implementation uses the **APT** package manager because the project was developed on **Kali Linux**, which is based on Debian. On Linux distributions that use different package managers (such as **DNF** on Fedora, **YUM** on older Red Hat/CentOS systems, or **Pacman** on Arch Linux), only the package management module needs to be modified or configured to use the appropriate package manager. All other modules remain compatible with standard Linux systems.
 
-The demonstration, testing, and screenshots presented in this report were performed on **Kali Linux**, but the application is designed so that it can be adapted to run on other Linux distributions with minimal configuration changes.
+The demonstration and testing presented in this report were performed on **Kali Linux**, but the application is designed so that it can be adapted to run on other Linux distributions with minimal configuration changes.
 
