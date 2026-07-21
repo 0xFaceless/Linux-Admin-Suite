@@ -123,7 +123,7 @@ add_user() {
 delete_user(){
 
 	show_header
-	read -rp "enter username" username
+	read -rp "Enter Username: " username
 
 	if ! id "$username" &>/dev/null
 	then
